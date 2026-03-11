@@ -1,0 +1,126 @@
+html {
+    scroll-behavior: smooth;
+}
+/* Google Font Integration - Add to top of your CSS */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif; /* Clean, professional look */
+}
+
+/* Entrance Animation */
+.fade-in {
+    animation: fadeInUp 1.2s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Refined Hero Box */
+.hero {
+    max-width: 700px;
+    margin: 15vh auto; /* Better vertical centering */
+    text-align: center;
+    padding: 4rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero h1 {
+    font-weight: 600;
+    letter-spacing: -1px;
+    font-size: 4rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #455A64;
+}
+
+/* Animated Button */
+.cta-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #607D8B;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button:hover {
+    background-color: #0288D1;
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(3, 169, 244, 0.4);
+}
+nav {
+    background-color: #607D8B;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav a {
+    color: #FFFFFF;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease; 
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    text-shadow: 0 0 8px #B3E5FC; 
+    background-color: rgba(255, 255, 255, 0.1); 
+    transform: scale(1.1);
+}
+
+main {
+    padding: 2rem;
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    min-height: 70vh;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    color: #546E7A;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.project-card {
+    background: #FFFFFF;
+    border: 2px solid #CFD8DC;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(96, 125, 139, 0.3);
+    border-color: #607D8B;
+}
+
+.project-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
